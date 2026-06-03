@@ -1,0 +1,8 @@
+timestamp,user,activity,details,source_ip,risk_note
+2026-06-01T08:58:19Z,anna.kowalska@contoso-example.com,EmailReceived,Subject: Payroll document review required,185.203.118.77,Suspicious email received
+2026-06-01T09:01:05Z,anna.kowalska@contoso-example.com,LinkClicked,URL: hxxps://contoso-payroll-review.example/login,82.132.185.42,User clicked suspicious link
+2026-06-01T09:21:43Z,anna.kowalska@contoso-example.com,NewInboxRule,Forward messages containing invoice to external address,196.45.21.88,Suspicious inbox rule created
+2026-06-01T09:24:10Z,anna.kowalska@contoso-example.com,ExternalForwardingEnabled,Forwarding destination: audit-mailbox-review.example,196.45.21.88,Potential mailbox compromise
+2026-06-01T09:27:52Z,anna.kowalska@contoso-example.com,EmailSent,Subject: Updated payment details,196.45.21.88,Potential malicious outbound email
+2026-06-01T10:18:33Z,anna.kowalska@contoso-example.com,PasswordReset,Password reset completed by admin,82.132.185.42,Containment action
+2026-06-01T10:19:47Z,anna.kowalska@contoso-example.com,SessionsRevoked,All active sessions revoked,82.132.185.42,Containment action

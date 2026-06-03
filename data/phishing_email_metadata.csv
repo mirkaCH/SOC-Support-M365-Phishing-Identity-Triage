@@ -1,0 +1,3 @@
+timestamp,recipient,sender,subject,attachment,url,classification,notes
+2026-06-01T08:58:19Z,anna.kowalska@contoso-example.com,payroll-support@contoso-payroll.example,Payroll document review required,None,hxxps://contoso-payroll-review.example/login,Suspicious,Credential harvesting suspected
+2026-06-01T09:04:12Z,mark.smith@contoso-example.com,payroll-support@contoso-payroll.example,Payroll document review required,None,hxxps://contoso-payroll-review.example/login,Suspicious,Similar email delivered to another user

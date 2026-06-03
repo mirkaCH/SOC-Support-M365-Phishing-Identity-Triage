@@ -1,0 +1,6 @@
+timestamp,user,source_ip,country,city,app,status,mfa_result,device,risk_note
+2026-06-01T08:42:12Z,anna.kowalska@contoso-example.com,82.132.185.42,United Kingdom,Manchester,Microsoft 365,Success,Passed,Windows 11 / Edge,Normal user login
+2026-06-01T09:13:45Z,anna.kowalska@contoso-example.com,196.45.21.88,Nigeria,Lagos,Microsoft 365,Failure,Not satisfied,Unknown / Chrome,Failed login from unusual location
+2026-06-01T09:14:22Z,anna.kowalska@contoso-example.com,196.45.21.88,Nigeria,Lagos,Microsoft 365,Success,Passed,Unknown / Chrome,Successful login after failure
+2026-06-01T09:20:02Z,anna.kowalska@contoso-example.com,196.45.21.88,Nigeria,Lagos,Exchange Online,Success,Passed,Unknown / Chrome,Mailbox access after unusual login
+2026-06-01T10:12:27Z,anna.kowalska@contoso-example.com,82.132.185.42,United Kingdom,Manchester,Microsoft 365,Success,Passed,Windows 11 / Edge,Legitimate UK login after containment
